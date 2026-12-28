@@ -37,9 +37,10 @@ Veritabanı scripti:
 ## ▶️ Kurulum
 
 1. MySQL’de `IstanbulTransportDB.sql` çalıştır
-2. ConnectionString’i `Db.cs` içinde düzenle
-3. Projeyi Visual Studio ile aç
-4. Çalıştır 🚀
+2. Bağlantı bilgisini `ISTANBUL_DB_CONNECTION` ortam değişkeniyle verin (örnek: `Server=localhost;Database=IstanbulTransportDB;Uid=root;Pwd=...;Charset=utf8mb4;`)
+3. Yapay zekâ asistanı için `GEMINI_API_KEY` ortam değişkenini tanımlayın (isteğe bağlı)
+4. Projeyi Visual Studio ile aç
+5. Çalıştır 🚀
 
 **Demo Login**
 

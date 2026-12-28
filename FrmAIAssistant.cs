@@ -87,6 +87,9 @@ namespace IstanbulMapProjesi
 
         private async Task<string> GetAIResponse(string soru)
         {
+            if (string.IsNullOrWhiteSpace(GEMINI_API_KEY))
+                return "Yapay zekâ asistanı için GEMINI_API_KEY ortam değişkenini tanımlayın.";
+
             try
             {
                 // Gemini API için prompt hazırla (İstanbul ulaşım odaklı)

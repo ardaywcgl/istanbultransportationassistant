@@ -11,7 +11,7 @@ namespace IstanbulMapProjesi
     {
         // Tek yerde tut: istersen Db.ConnectionString'e bağlarız
         private readonly string connectionString =
-            "Server=localhost;Database=IstanbulTransportDB;Uid=root;Pwd=;Charset=utf8mb4;";
+            Db.ConnectionString;
 
         public FrmCuzdan()
         {

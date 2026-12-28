@@ -12,7 +12,7 @@ namespace IstanbulMapProjesi
     {
         // Tek yerde dursun
         private readonly string connectionString =
-            "Server=localhost;Database=IstanbulTransportDB;Uid=root;Pwd=;Charset=utf8mb4;";
+            Db.ConnectionString;
 
         public Form1()
         {
