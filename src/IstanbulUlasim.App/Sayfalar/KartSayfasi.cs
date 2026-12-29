@@ -11,6 +11,7 @@ using DevExpress.XtraGrid;
 using DevExpress.XtraGrid.Views.Grid;
 using IstanbulUlasim.Alan;
 using IstanbulUlasim.App.Ortak;
+using IstanbulUlasim.Rapor;
 
 namespace IstanbulUlasim.App.Sayfalar
 {
@@ -76,8 +77,15 @@ namespace IstanbulUlasim.App.Sayfalar
             sol.Controls.Add(hizli, 0, 4);
             sol.Controls.Add(yukle, 0, 5);
 
-            var sag = Tema.Dikey(36, -1);
-            sag.Controls.Add(Tema.Etiket("İşlem geçmişi", 14f, kalin: true), 0, 0);
+            var pdf = Tema.Dugme("PDF raporu");
+            pdf.Click += (s, e) => PdfRapor.Kaydet(FindForm(),
+                new KartRaporu(Oturum.AktifKart, Oturum.KartDeposu.Gecmis(Oturum.AktifKart), Oturum.Kullanici.Ad, DateTime.Now));
+            var baslik = Tema.Yatay(-100, 130);
+            baslik.Controls.Add(Tema.Etiket("İşlem geçmişi", 14f, kalin: true), 0, 0);
+            baslik.Controls.Add(pdf, 1, 0);
+
+            var sag = Tema.Dikey(46, -1);
+            sag.Controls.Add(baslik, 0, 0);
             sag.Controls.Add(_gecmis, 0, 1);
 
             var ana = Tema.Yatay(376, -100);

@@ -1,0 +1,55 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+actor "Kullanıcı" as K
+participant RotaSayfasi as R
+participant RotaMotoru as M
+participant "OgrenciKart : Kart" as C
+participant KartDeposu as D
+database SQLite as S
+K -> R : Rota bul
+activate R
+R -> M : Bul(bas, son, strateji, saat)
+activate M
+M -> M : Dijkstra
+M --> R : Rota
+deactivate M
+R -> C : RotaUcreti(binisSayisi)
+C --> R : ücret
+R --> K : süre, ücret, harita
+deactivate R
+K -> R : Öde
+activate R
+R -> D : Ode(kart, ücret, açıklama)
+activate D
+D -> C : OdemeKontrol(ücret)
+alt bakiye yetersiz
+ C --> D : YetersizBakiyeException
+ D --> R : YetersizBakiyeException
+ R --> K : "Bakiye yetersiz"
+else bakiye yeterli
+ D -> S : UPDATE Kart, INSERT Islem
+ S --> D : commit
+ D -> C : Ode(ücret)
+ D --> R : tamam
+ deactivate D
+ R --> K : kalan bakiye
+end
+deactivate R
+@enduml

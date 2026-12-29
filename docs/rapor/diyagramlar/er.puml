@@ -1,0 +1,85 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+hide methods
+skinparam linetype ortho
+left to right direction
+entity Kullanici { 
+ *Id : INTEGER <<PK>>
+ --
+ AdAnahtar : TEXT <<UNIQUE>>
+ Ad : TEXT
+ SifreOzeti : BLOB
+ Tuz : BLOB
+}
+entity Kart { 
+ *Id : INTEGER <<PK>>
+ --
+ KullaniciId : INTEGER <<FK>>
+ Tur : TEXT
+ Numara : TEXT <<UNIQUE>>
+ BakiyeKurus : INTEGER (>= 0)
+}
+entity Islem { 
+ *Id : INTEGER <<PK>>
+ --
+ KartId : INTEGER <<FK>>
+ Tarih : TEXT
+ Tur : TEXT
+ TutarKurus : INTEGER
+ Aciklama : TEXT
+}
+entity Hat { 
+ *Kod : TEXT <<PK>>
+ --
+ Ad : TEXT
+ Tur : TEXT
+ Renk : TEXT
+ IlkSefer : TEXT
+ SonSefer : TEXT
+ AralikDk : INTEGER
+ Sira : INTEGER
+}
+entity Guzergah { 
+ *HatKod : TEXT <<PK, FK>>
+ *Sira : INTEGER <<PK>>
+ --
+ DurakId : INTEGER <<FK>>
+ Enlem : REAL
+ Boylam : REAL
+}
+entity Durak { 
+ *Id : INTEGER <<PK>>
+ --
+ Ad : TEXT <<UNIQUE>>
+ Enlem : REAL
+ Boylam : REAL
+}
+entity Yuruyus { 
+ *DurakA : INTEGER <<PK, FK>>
+ *DurakB : INTEGER <<PK, FK>>
+ --
+ Dakika : REAL
+}
+Kullanici ||--|{ Kart
+Kart ||--o{ Islem
+Hat ||--|{ Guzergah
+Durak |o--o{ Guzergah
+Durak ||--o{ Yuruyus
+@enduml

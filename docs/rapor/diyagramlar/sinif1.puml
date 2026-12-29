@@ -1,0 +1,60 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+hide empty members
+abstract class Hat { 
+ +Kod : string
+ +Ad : string
+ +SeferAraligiDk : int
+ +Duraklar : IReadOnlyList<Durak>
+ +{abstract} TurAdi : string
+ #{abstract} OrtalamaHizKmSaat : double
+ +SureDakika(km, saat) : double
+ +HizmetteMi(saat) : bool
+ +SeferSaatleri() : IEnumerable<TimeSpan>
+ +MesafeKm(bas, son) : double
+}
+class Durak { 
+ +Ad : string
+ +Konum : Konum
+}
+class MetroHatti
+class EkspresMetroHatti
+class MarmarayHatti
+class TramvayHatti
+class FunikulerHatti
+class MetrobusHatti
+class VapurHatti
+class OtobusHatti { 
+ +SureDakika(km, saat) : double
+}
+class HatFabrikasi <<static>> { 
+ +{static} Olustur(bilgi) : Hat
+}
+Hat <|-- MetroHatti
+Hat <|-- MarmarayHatti
+Hat <|-- TramvayHatti
+Hat <|-- FunikulerHatti
+Hat <|-- MetrobusHatti
+Hat <|-- VapurHatti
+Hat <|-- OtobusHatti
+MetroHatti <|-- EkspresMetroHatti
+Hat o-right- Durak : 2..*
+HatFabrikasi .right.> Hat : üretir
+@enduml

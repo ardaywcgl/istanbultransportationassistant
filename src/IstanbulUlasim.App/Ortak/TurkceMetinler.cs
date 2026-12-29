@@ -34,6 +34,8 @@ namespace IstanbulUlasim.App.Ortak
                 {
                     case StringId.XtraMessageBoxOkButtonText: return "Tamam";
                     case StringId.XtraMessageBoxCancelButtonText: return "Vazgeç";
+                    case StringId.XtraMessageBoxYesButtonText: return "Evet";
+                    case StringId.XtraMessageBoxNoButtonText: return "Hayır";
                     case StringId.TextEditMenuUndo: return "Geri al";
                     case StringId.TextEditMenuCut: return "Kes";
                     case StringId.TextEditMenuCopy: return "Kopyala";

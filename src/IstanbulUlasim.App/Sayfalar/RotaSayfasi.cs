@@ -11,6 +11,7 @@ using DevExpress.XtraEditors.Controls;
 using IstanbulUlasim.Alan;
 using IstanbulUlasim.App.Ortak;
 using IstanbulUlasim.Motor;
+using IstanbulUlasim.Rapor;
 
 namespace IstanbulUlasim.App.Sayfalar
 {
@@ -26,6 +27,7 @@ namespace IstanbulUlasim.App.Sayfalar
         private readonly LabelControl _ayrinti = Tema.Etiket("", 9.75f);
         private readonly LabelControl _adimlar = Tema.Etiket("", 9.75f);
         private readonly SimpleButton _ode = Tema.Dugme("");
+        private readonly SimpleButton _pdf = Tema.Dugme("PDF raporu");
         private readonly Harita _harita;
         private Rota _rota;
 
@@ -60,6 +62,7 @@ namespace IstanbulUlasim.App.Sayfalar
             var bul = Tema.Dugme("Rota bul", birincil: true);
             bul.Click += (s, e) => Bul();
             _ode.Click += (s, e) => Ode();
+            _pdf.Click += (s, e) => PdfKaydet();
 
             _adimlar.AllowHtmlString = true;
             _adimlar.Dock = DockStyle.Top;
@@ -69,6 +72,10 @@ namespace IstanbulUlasim.App.Sayfalar
             var dugmeler = Tema.Yatay(-40, -60);
             dugmeler.Controls.Add(degistir, 0, 0);
             dugmeler.Controls.Add(bul, 1, 0);
+
+            var altSatir = Tema.Yatay(-65, -35);
+            altSatir.Controls.Add(_ode, 0, 0);
+            altSatir.Controls.Add(_pdf, 1, 0);
 
             var saatSatiri = Tema.Yatay(100, -100);
             saatSatiri.Controls.Add(_saat, 0, 0);
@@ -85,7 +92,7 @@ namespace IstanbulUlasim.App.Sayfalar
             sol.Controls.Add(_ozet, 0, 7);
             sol.Controls.Add(_ayrinti, 0, 8);
             sol.Controls.Add(adimAlani, 0, 9);
-            sol.Controls.Add(_ode, 0, 10);
+            sol.Controls.Add(altSatir, 0, 10);
             sol.Padding = new Padding(0, 0, 12, 0);
 
             var ana = Tema.Yatay(360, -100);
@@ -168,7 +175,7 @@ namespace IstanbulUlasim.App.Sayfalar
                 _ozet.Text = "";
                 _ayrinti.Text = "";
                 _adimlar.Text = "İki durak seçip “Rota bul”a basın; süreyi, aktarmaları ve ücreti gösterelim.";
-                _ode.Visible = false;
+                _ode.Visible = _pdf.Visible = false;
                 return;
             }
 
@@ -178,6 +185,7 @@ namespace IstanbulUlasim.App.Sayfalar
                 + $" · {ucret:N2} ₺ ({Oturum.AktifKart.TurAdi} kart)";
             _adimlar.Text = AdimMetni(_rota);
             _ode.Visible = ucret > 0;
+            _pdf.Visible = true;
             _ode.Text = $"{Oturum.AktifKart.TurAdi} kartla öde ({ucret:N2} ₺)";
         }
 
@@ -187,6 +195,13 @@ namespace IstanbulUlasim.App.Sayfalar
             foreach (RotaAdimi a in rota.Adimlar)
                 m.Append($"<color={a.RenkKodu}><size=+3>●</size></color>  <b>{a.Baslik}</b>  {Math.Ceiling(a.Dakika):0} dk<br>{a.Aciklama}<br><br>");
             return m.ToString();
+        }
+
+        private void PdfKaydet()
+        {
+            var rapor = new RotaRaporu(_rota, Oturum.AktifKart, _saat.Time.TimeOfDay, Oturum.Kullanici.Ad, DateTime.Now);
+            using (Image harita = _harita.Goruntu())
+                PdfRapor.Kaydet(FindForm(), rapor, harita);
         }
 
         private void Ode()

@@ -1,0 +1,49 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+start
+:Başlangıç ve varış durağını seç;
+:Kalkış saati ve tercihi seç;
+:"Rota bul"a bas;
+if (Duraklar seçili ve farklı mı?) then (hayır)
+ :Uyarı göster;
+ stop
+else (evet)
+endif
+:Rota motoru en iyi yolu arar;
+if (Bu saatte rota var mı?) then (hayır)
+ :"Sefer yok" yaz;
+ stop
+else (evet)
+endif
+:Rotayı haritada çiz;
+:Süre, aktarma ve ücreti göster;
+if (Kullanıcı öde'ye bastı mı?) then (hayır)
+ stop
+else (evet)
+endif
+if (Bakiye yeterli mi?) then (hayır)
+ :Ödemeyi reddet, uyar;
+ stop
+else (evet)
+endif
+:Bakiyeyi düş ve işlemi\ntek transaction ile kaydet;
+:Kalan bakiyeyi göster;
+stop
+@enduml

@@ -1,0 +1,52 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+hide empty members
+class RotaMotoru { 
+ +Bul(bas, son, strateji, saat) : Rota
+}
+class UlasimAgi { 
+ +DurakBul(ad) : Durak
+ +HatBul(kod) : Hat
+}
+interface IRotaStratejisi { 
+ +Ad : string
+ +Maliyet(dakika, binis) : double
+}
+class EnHizliStrateji
+class EnAzAktarmaStratejisi
+class Rota { 
+ +ToplamDakika : int
+ +AktarmaSayisi : int
+}
+abstract class RotaAdimi { 
+ +{abstract} Dakika : double
+ +{abstract} Baslik : string
+}
+class BinisAdimi
+class YuruyusAdimi
+RotaMotoru --> UlasimAgi
+RotaMotoru .right.> IRotaStratejisi : kullanır
+IRotaStratejisi <|.. EnHizliStrateji
+IRotaStratejisi <|.. EnAzAktarmaStratejisi
+RotaMotoru .left.> Rota : üretir
+Rota *-- "1..*" RotaAdimi
+RotaAdimi <|-- BinisAdimi
+RotaAdimi <|-- YuruyusAdimi
+@enduml

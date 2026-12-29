@@ -1,0 +1,46 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+left to right direction
+actor "Kullanıcı" as K
+actor "Gemini API" as G <<dış sistem>>
+rectangle "İstanbul Ulaşım Asistanı" {
+ usecase "Hesap oluştur" as U0
+ usecase "Giriş yap" as U1
+ usecase "Rota bul" as U2
+ usecase "Hatları ve sefer\nsaatlerini incele" as U3
+ usecase "Bakiye yükle" as U4
+ usecase "Rota ücretini öde" as U5
+ usecase "Bakiyeyi kontrol et" as U6
+ usecase "İstatistikleri gör" as U7
+ usecase "PDF raporu al" as U8
+ usecase "AI Asistan'a sor" as U9
+}
+K --> U0
+K --> U1
+K --> U2
+K --> U3
+K --> U4
+K --> U7
+K --> U8
+K --> U9
+U2 <.. U5 : <<extend>>
+U5 ..> U6 : <<include>>
+U9 --> G
+@enduml

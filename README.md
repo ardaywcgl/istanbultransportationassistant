@@ -12,6 +12,7 @@ C#, DevExpress WinForms ve SQLite ile yazıldı. Nesne Tabanlı Programlama ders
 - **Kartım:** Tam ve öğrenci kart, bakiye yükleme, rota ücretini ödeme, işlem geçmişi.
 - **İstatistik:** Ağın özeti ve kişisel harcama grafiği.
 - **AI Asistan (isteğe bağlı):** Türkçe soruları, uygulamanın kendi rota motorunu kullanarak cevaplar.
+- **PDF raporu:** Rota ve kart hesap özeti PDF olarak kaydedilir.
 - Açık ve koyu tema. AI Asistan dışında her şey internetsiz çalışır.
 
 ## Çalıştırma
@@ -46,7 +47,9 @@ Başka bir model için `GEMINI_MODEL` kullanılabilir. Anahtarı koda veya depoy
 
 Yeni hat eklemek için `Core/Veri/Gomulu/hatlar.txt` dosyasına bir satır ekleyin ve `Veritabani.AgSurumu` değerini artırın.
 
-Sınıf diyagramı ve sunum akışı: [docs/SUNUM.md](docs/SUNUM.md)
+Kurulum dosyası için `CreateSetup.bat` çalıştırılır (Inno Setup 6 gerekir).
+
+Proje raporu: [docs/rapor](docs/rapor) · Sınıf diyagramı ve sunum akışı: [docs/SUNUM.md](docs/SUNUM.md)
 
 ## Veri hakkında
 

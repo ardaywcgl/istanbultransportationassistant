@@ -1,0 +1,35 @@
+@startuml
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 12
+skinparam ArrowColor #44505E
+skinparam ClassBackgroundColor #EEF4FB
+skinparam ClassBorderColor #1F5FA8
+skinparam ActivityBackgroundColor #EEF4FB
+skinparam ActivityBorderColor #1F5FA8
+skinparam ActivityDiamondBackgroundColor #FFF6DD
+skinparam ActivityDiamondBorderColor #B7860B
+skinparam UsecaseBackgroundColor #EEF4FB
+skinparam UsecaseBorderColor #1F5FA8
+skinparam ParticipantBackgroundColor #EEF4FB
+skinparam ParticipantBorderColor #1F5FA8
+skinparam ObjectBackgroundColor #EEF4FB
+skinparam ObjectBorderColor #1F5FA8
+hide circle
+skinparam nodesep 90
+skinparam ranksep 60
+actor "Kullanıcı" as K
+rectangle ":AsistanSayfasi" as A #EEF4FB
+rectangle ":GeminiAsistani" as G #EEF4FB
+rectangle "Gemini API" as W #FFF6DD
+rectangle ":AsistanAraclari" as T #EEF4FB
+rectangle ":RotaMotoru" as M #EEF4FB
+K --> A : 1: soru yazar
+A --> G : 2: SorAsync(soru)
+G --> W : 3: soru + araç tanımları\n6: araç sonucu
+W --> G : 4: rota_bul çağrısı\n7: cevap metni
+G --> T : 5: Calistir("rota_bul", girdi)
+T --> M : 5.1: Bul(bas, son, strateji, saat)
+G --> A : 8: cevap
+@enduml

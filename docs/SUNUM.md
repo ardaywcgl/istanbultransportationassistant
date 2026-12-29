@@ -17,14 +17,15 @@
 4. **Kartım:** 200 ₺ yükle, rotaya dön, öde. Sonra öğrenci karta geç; aynı rotanın ücreti düşer.
    *Söyle:* “Aynı metot, kart türüne göre farklı sonuç: çok biçimlilik.”
 5. **Gece:** Saati 03:00 yap, Taksim → Hacıosman ara: “Sefer yok”. Beylikdüzü → Söğütlüçeşme çalışır, çünkü metrobüs 24 saat.
-6. **Hatlar, İstatistik, koyu tema:** kısaca göster.
-7. **AI Asistan:** “Üsküdar’dan Taksim’e öğrenci kartıyla kaç lira?”
+6. **PDF raporu:** Rota Bul veya Kartım sayfasından bir PDF kaydet ve aç.
+7. **Hatlar, İstatistik, koyu tema:** kısaca göster.
+8. **AI Asistan:** “Üsküdar’dan Taksim’e öğrenci kartıyla kaç lira?”
 
 ## NTP kavramları kodda nerede?
 
 | Kavram | Yer | Tek cümlelik açıklama |
 |---|---|---|
-| Soyutlama | `Hat`, `Kart`, `RotaAdimi` | Ortak kavram bir kez tanımlandı, nesnesi doğrudan oluşturulamaz. |
+| Soyutlama | `Hat`, `Kart`, `RotaAdimi`, `Rapor` | Ortak kavram bir kez tanımlandı, nesnesi doğrudan oluşturulamaz. |
 | Kalıtım | `MetroHatti : Hat`, `EkspresMetroHatti : MetroHatti` | Sefer saati ve güzergâh kodu atadan gelir. |
 | Çok biçimlilik | `Hat.SureDakika`, `Kart.BinisUcreti` | Otobüs yoğun saatte yavaşlar, metro yavaşlamaz; çağıran kod bunu bilmez. |
 | Kapsülleme | `Kart.Bakiye` (`private set`) | Bakiye yalnızca `Yukle` ve `Ode` ile değişir. |

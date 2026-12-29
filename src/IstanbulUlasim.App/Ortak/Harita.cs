@@ -67,6 +67,14 @@ namespace IstanbulUlasim.App.Ortak
             else _harita.ZoomToFit(_rota.Items.OfType<MapPolyline>().Cast<MapItem>(), 0.4);
         }
 
+        /// <summary>Haritanın ekrandaki hâlinin resmi (PDF raporu için).</summary>
+        public Image Goruntu()
+        {
+            var resim = new Bitmap(_harita.Width, _harita.Height);
+            _harita.DrawToBitmap(resim, new Rectangle(Point.Empty, _harita.Size));
+            return resim;
+        }
+
         private void Sifirla()
         {
             _harita.CenterPoint = new GeoPoint(41.03, 29.0);
