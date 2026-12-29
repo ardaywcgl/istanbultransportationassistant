@@ -61,6 +61,22 @@ namespace IstanbulUlasim.Tests
             Assert.NotNull(_g.Motor.Bul(D("Beylikdüzü"), D("Söğütlüçeşme"), new EnHizliStrateji(), TimeSpan.FromHours(3)));
 
         [Fact]
+        public void Aktarma_aninda_kapanmis_hatta_binilmez()
+        {
+            // 23:55'te metrobüse binen yolcu Mecidiyeköy'e vardığında M2 kapanmıştır.
+            Assert.Null(_g.Motor.Bul(D("Beylikdüzü"), D("Hacıosman"), new EnHizliStrateji(), new TimeSpan(23, 55, 0)));
+        }
+
+        [Fact]
+        public void Yogun_saat_hatta_binilen_ana_gore_hesaplanir()
+        {
+            // 25E'ye 16:55'te binen yolcunun yolunun çoğu 17:00 sonrası yoğun saate denk gelir.
+            var ogle = _g.Motor.Bul(D("Sarıyer"), D("Bebek"), new EnAzAktarmaStratejisi(), Ogle);
+            var aksam = _g.Motor.Bul(D("Sarıyer"), D("Bebek"), new EnAzAktarmaStratejisi(), new TimeSpan(16, 55, 0));
+            Assert.True(aksam.ToplamDakika > ogle.ToplamDakika);
+        }
+
+        [Fact]
         public void Ayni_durak_reddedilir() => Assert.Throws<ArgumentException>(() => Hizli("Taksim", "Taksim"));
 
         [Fact]

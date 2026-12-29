@@ -8,7 +8,8 @@ namespace IstanbulUlasim.Motor
     /// <summary>
     /// Dijkstra algoritmasıyla rota bulur. Düğüm yalnızca durak değil, (durak, içinde bulunulan hat) ikilisidir;
     /// böylece her hat değişimi ayrı bir "biniş" kenarı olur ve bekleme süresi doğru hesaplanır.
-    /// Hat null ise yolcu durakta yayadır.
+    /// Hat null ise yolcu durakta yayadır. Hattın açık olup olmadığına ve trafiğe, yolcunun o noktaya
+    /// vardığı saate göre bakılır.
     /// </summary>
     public sealed class RotaMotoru
     {
@@ -36,6 +37,7 @@ namespace IstanbulUlasim.Motor
             var baslangic = new Dugum(bas, null);
             var hedef = new Dugum(son, null);
             var maliyet = new Dictionary<Dugum, double> { [baslangic] = 0 };
+            var gecen = new Dictionary<Dugum, double> { [baslangic] = 0 }; // yola çıkıştan beri geçen dakika
             var gelis = new Dictionary<Dugum, Hareket>();
             var kesin = new HashSet<Dugum>();
             var kuyruk = new OncelikKuyrugu();
@@ -46,11 +48,13 @@ namespace IstanbulUlasim.Motor
                 if (!kesin.Add(simdiki)) continue;
                 if (simdiki.Equals(hedef)) return RotayiKur(gelis, hedef);
 
-                foreach (Hareket h in Hareketler(simdiki, saat))
+                TimeSpan an = GunIcinde(saat + TimeSpan.FromMinutes(gecen[simdiki]));
+                foreach (Hareket h in Hareketler(simdiki, an))
                 {
                     double yeni = maliyet[simdiki] + strateji.Maliyet(h.Dakika, h.BinisMi);
                     if (maliyet.TryGetValue(h.Son, out double eski) && eski <= yeni) continue;
                     maliyet[h.Son] = yeni;
+                    gecen[h.Son] = gecen[simdiki] + h.Dakika;
                     gelis[h.Son] = h;
                     kuyruk.Ekle(h.Son, yeni);
                 }
@@ -59,11 +63,11 @@ namespace IstanbulUlasim.Motor
             return null;
         }
 
-        private IEnumerable<Hareket> Hareketler(Dugum d, TimeSpan saat)
+        private IEnumerable<Hareket> Hareketler(Dugum d, TimeSpan an)
         {
             if (d.Hat == null)
             {
-                foreach (Hat hat in _ag.DuraktanGecenHatlar(d.Durak).Where(h => h.HizmetteMi(saat)))
+                foreach (Hat hat in _ag.DuraktanGecenHatlar(d.Durak).Where(h => h.HizmetteMi(an)))
                     yield return new Hareket(d, new Dugum(d.Durak, hat), hat.OrtalamaBeklemeDk + PeronDk);
 
                 foreach (var y in _yuruyus[d.Durak])
@@ -81,10 +85,12 @@ namespace IstanbulUlasim.Motor
                 {
                     if (k < 0 || k >= duraklar.Count) continue;
                     double km = d.Hat.MesafeKm(d.Durak, duraklar[k]);
-                    yield return new Hareket(d, new Dugum(duraklar[k], d.Hat), d.Hat.SureDakika(km, saat));
+                    yield return new Hareket(d, new Dugum(duraklar[k], d.Hat), d.Hat.SureDakika(km, an));
                 }
             }
         }
+
+        private static TimeSpan GunIcinde(TimeSpan t) => TimeSpan.FromTicks(t.Ticks % TimeSpan.TicksPerDay);
 
         private static Rota RotayiKur(Dictionary<Dugum, Hareket> gelis, Dugum hedef)
         {

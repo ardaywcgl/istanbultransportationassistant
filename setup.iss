@@ -1,11 +1,11 @@
-; Inno Setup Script for IstanbulMapProjesi
+﻿; Inno Setup Script for IstanbulUlasimAsistani
 ; Bu scripti derlemek için Inno Setup Compiler gereklidir
 ; İndirme: https://jrsoftware.org/isdl.php
 
 #define MyAppName "İstanbul Ulaşım Asistanı"
-#define MyAppVersion "1.0"
-#define MyAppPublisher "İstanbulMapProjesi"
-#define MyAppExeName "IstanbulMapProjesi.exe"
+#define MyAppVersion "2.0"
+#define MyAppPublisher "Yasir Arda Ayvacıoğlu"
+#define MyAppExeName "IstanbulUlasimAsistani.exe"
 
 [Setup]
 ; Uygulama bilgileri
@@ -34,18 +34,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Name: "quicklaunchicon"; Description: "{cm:CreateQuickLaunchIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked; OnlyBelowVersion: 6.1
 
 [Files]
-; Ana uygulama dosyası
-Source: "bin\Release\IstanbulMapProjesi.exe"; DestDir: "{app}"; Flags: ignoreversion
-Source: "bin\Release\IstanbulMapProjesi.exe.config"; DestDir: "{app}"; Flags: ignoreversion
-Source: "bin\Release\IstanbulMapProjesi.pdb"; DestDir: "{app}"; Flags: ignoreversion
-
-; DLL dosyaları
-Source: "bin\Release\*.dll"; DestDir: "{app}"; Flags: ignoreversion
-Source: "bin\Release\*.xml"; DestDir: "{app}"; Flags: ignoreversion
-
-; Kaynak dosyalar
-Source: "istanbul.jpg"; DestDir: "{app}"; Flags: ignoreversion
-Source: "Resources\istanbul.jpg"; DestDir: "{app}\Resources"; Flags: ignoreversion
+Source: "src\IstanbulUlasim.App\bin\Release\net48\*"; DestDir: "{app}"; Excludes: "*.pdb,*.xml"; Flags: ignoreversion recursesubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"

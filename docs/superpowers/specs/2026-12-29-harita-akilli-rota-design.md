@@ -22,7 +22,7 @@ Canlı İETT/Metro verisi, gerçek ödeme, bütün İstanbul ağı, mobil/web s�
 - .NET Framework 4.8, DevExpress 25.1.7 (NuGet'ten; kurulum gerekmez).
 - Sunum bilgisayarında veritabanı sunucusu gerekmez: SQLite, `%LocalAppData%\IstanbulUlasim\ulasim.db`.
 - Süreler, sefer aralıkları ve ücretler yaklaşıktır; arayüzde "Demo verisi" olarak belirtilir.
-- Kıyı verisi OpenStreetMap türevidir (ODbL); haritada "© OpenStreetMap katkıcıları" yazar.
+- Kıyı verisi GSHHG (LGPL) kaynaklıdır; kaynağı haritanın altında yazar.
 
 ## Yaklaşımlar
 1. **Harita ve akıllı rota (seçilen):** projenin adına ve OOP hedefine en uygun.
