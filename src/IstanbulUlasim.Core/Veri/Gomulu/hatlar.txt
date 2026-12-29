@@ -1,0 +1,22 @@
+# Kod;Ad;Tür;Renk;İlk sefer;Son sefer;Aralık(dk);Duraklar  ("~enlem,boylam" yalnızca çizgiye şekil verir)
+M1A;Yenikapı – Atatürk Havalimanı;Metro;#E32726;06:00;00:00;6;Yenikapı|Aksaray|Emniyet-Fatih|Topkapı-Ulubatlı|Bayrampaşa-Maltepe|Sağmalcılar|Kocatepe|Otogar|Terazidere|Davutpaşa-YTÜ|Merter|Zeytinburnu|Bakırköy-İncirli|Bahçelievler|Ataköy-Şirinevler|Yenibosna|DTM-İstanbul Fuar Merkezi|Atatürk Havalimanı
+M2;Yenikapı – Hacıosman;Metro;#009641;06:00;00:00;5;Yenikapı|Vezneciler|Haliç|Şişhane|Taksim|Osmanbey|Şişli-Mecidiyeköy|Gayrettepe|Levent|4. Levent|Sanayi Mahallesi|İTÜ-Ayazağa|Atatürk Oto Sanayi|Darüşşafaka|Hacıosman
+M4;Kadıköy – Sabiha Gökçen Havalimanı;Metro;#E82283;06:00;00:00;5;Kadıköy|Ayrılık Çeşmesi|Acıbadem|Ünalan|Göztepe Metro|Yenisahra|Kozyatağı|Bostancı Metro|Küçükyalı Metro|Maltepe Metro|Huzurevi|Gülsuyu|Esenkent|Hastane-Adliye|Soğanlık|Kartal Metro|Yakacık-Adnan Kahveci|Pendik Metro|Tavşantepe|Fevzi Çakmak|Yayalar|Kurtköy|Sabiha Gökçen Havalimanı
+M5;Üsküdar – Çekmeköy;Metro;#7B3F98;06:00;00:00;5;Üsküdar|Fıstıkağacı|Bağlarbaşı|Altunizade|Kısıklı|Bulgurlu|Ümraniye|Çarşı|Yamanevler|Çakmak|Ihlamurkuyu|Altınşehir|İmam Hatip Lisesi|Dudullu|Necip Fazıl|Çekmeköy
+M6;Levent – Boğaziçi Üniversitesi;Metro;#B28E4E;06:00;00:00;8;Levent|Nispetiye|Etiler|Boğaziçi Üniversitesi
+M7;Yıldız – Mahmutbey;Metro;#F06EA0;06:00;00:00;6;Yıldız|Fulya|Mecidiyeköy|Çağlayan|Kağıthane|Nurtepe|Alibeyköy|Çırçır|Veysel Karani-Akşemsettin|Yeşilpınar|Kazım Karabekir|Yenimahalle|Karadeniz Mahallesi|Tekstilkent-Giyimkent|Oruç Reis|Göztepe Mahallesi|Mahmutbey
+M11;Gayrettepe – İstanbul Havalimanı;EkspresMetro;#A0529C;06:00;00:00;15;Gayrettepe|Kağıthane|Kemerburgaz|Göktürk|İhsaniye|İstanbul Havalimanı
+MR;Marmaray Halkalı – Gebze;Marmaray;#3E6E9E;06:00;23:30;12;Halkalı|Mustafa Kemal|Küçükçekmece|Florya|Florya Akvaryum|Yeşilköy|Yeşilyurt|Ataköy|Bakırköy|Yenimahalle Marmaray|Zeytinburnu Marmaray|Kazlıçeşme|Yenikapı|Sirkeci|Üsküdar|Ayrılık Çeşmesi|Söğütlüçeşme|Feneryolu|Göztepe|Erenköy|Suadiye|Bostancı|Küçükyalı|İdealtepe|Süreyya Plajı|Maltepe|Cevizli|Atalar|Başak|Kartal|Yunus|Pendik|Kaynarca|Tersane|Güzelyalı|Aydıntepe|İçmeler|Tuzla|Çayırova|Fatih|Osmangazi|Darıca|Gebze
+MB;Metrobüs Beylikdüzü – Söğütlüçeşme;Metrobus;#C08A00;00:00;00:00;2;Beylikdüzü Sondurak|Beylikdüzü|~40.9945,28.7000|Avcılar Merkez|Küçükçekmece Metrobüs|Beşyol|Sefaköy|Yenibosna|Ataköy-Şirinevler|Bahçelievler|Bakırköy-İncirli|Zeytinburnu|Merter|Cevizlibağ|Topkapı|Edirnekapı|Ayvansaray|Halıcıoğlu|Okmeydanı|Perpa|Çağlayan|Mecidiyeköy|Zincirlikuyu|~41.0500,29.0300|15 Temmuz Şehitler Köprüsü|Altunizade|Acıbadem Metrobüs|Uzunçayır|Fikirtepe|Söğütlüçeşme
+T1;Kabataş – Zeytinburnu;Tramvay;#1F5FA8;06:00;00:00;4;Kabataş|Fındıklı|Tophane|Karaköy|Eminönü|Sirkeci|Gülhane|Sultanahmet|Çemberlitaş|Beyazıt|Laleli-Üniversite|Yusufpaşa|Haseki|Fındıkzade|Çapa-Şehremini|Pazartekke|Topkapı|Cevizlibağ|Merkezefendi|Zeytinburnu
+F1;Taksim – Kabataş;Funikuler;#8A6D3B;06:15;00:00;5;Taksim|Kabataş
+V1;Kadıköy – Eminönü;Vapur;#0093C9;07:00;21:00;20;Kadıköy|~40.9960,29.0130|~41.0190,28.9890|~41.0195,28.9760|Eminönü
+V2;Kadıköy – Karaköy;Vapur;#0093C9;06:30;23:00;20;Kadıköy|~40.9960,29.0130|~41.0190,28.9890|Karaköy
+V3;Kadıköy – Beşiktaş;Vapur;#0093C9;07:15;22:45;30;Kadıköy|~40.9960,29.0130|~41.0220,29.0010|Beşiktaş
+V4;Üsküdar – Eminönü;Vapur;#0093C9;06:30;23:00;20;Üsküdar|~41.0210,28.9900|~41.0195,28.9760|Eminönü
+V5;Üsküdar – Beşiktaş;Vapur;#0093C9;06:30;23:30;15;Üsküdar|Beşiktaş
+V6;Kabataş – Adalar;Vapur;#0093C9;06:50;21:00;60;Kabataş|~41.0200,28.9980|~40.9960,29.0130|Kadıköy|~40.9880,29.0080|~40.9600,29.0100|Kınalıada|Burgazada|Heybeliada|Büyükada
+15F;Beykoz – Kadıköy;Otobus;#3C7D3C;06:00;23:00;20;Beykoz|Paşabahçe|Çubuklu|Kanlıca|Anadolu Hisarı|Çengelköy|Beylerbeyi|Üsküdar|Kadıköy
+25E;Sarıyer – Kabataş;Otobus;#3C7D3C;06:00;23:30;12;Sarıyer|Büyükdere|Tarabya|Yeniköy|İstinye|Emirgan|Rumeli Hisarı|Bebek|Arnavutköy|Ortaköy|Beşiktaş|Kabataş
+500T;Tuzla – Cevizlibağ;Otobus;#3C7D3C;05:00;23:30;10;Tuzla|Pendik Metro|Kartal Metro|Maltepe Metro|Bostancı Metro|Kozyatağı|~41.0450,29.1150|Kavacık|~41.0912,29.0612|4. Levent|~41.0850,28.9500|Edirnekapı|Topkapı|Cevizlibağ
+DT2;Ortaköy – Taksim;Otobus;#3C7D3C;07:00;23:00;15;Ortaköy|Beşiktaş|~41.0405,28.9950|Taksim

@@ -1,0 +1,193 @@
+# Ad;Enlem;Boylam  (yaklaşık konumlar)
+Yenikapı;41.0053;28.9512
+Vezneciler;41.0120;28.9603
+Haliç;41.0228;28.9665
+Şişhane;41.0285;28.9730
+Taksim;41.0370;28.9857
+Osmanbey;41.0525;28.9873
+Şişli-Mecidiyeköy;41.0645;28.9925
+Gayrettepe;41.0685;29.0105
+Levent;41.0765;29.0140
+4. Levent;41.0860;29.0075
+Sanayi Mahallesi;41.0945;29.0045
+İTÜ-Ayazağa;41.1080;29.0215
+Atatürk Oto Sanayi;41.1190;29.0245
+Darüşşafaka;41.1290;29.0255
+Hacıosman;41.1400;29.0305
+Aksaray;41.0120;28.9485
+Emniyet-Fatih;41.0175;28.9395
+Topkapı-Ulubatlı;41.0245;28.9305
+Bayrampaşa-Maltepe;41.0335;28.9215
+Sağmalcılar;41.0410;28.9075
+Kocatepe;41.0485;28.8955
+Otogar;41.0404;28.8945
+Terazidere;41.0305;28.8980
+Davutpaşa-YTÜ;41.0205;28.9005
+Merter;41.0075;28.8960
+Zeytinburnu;41.0018;28.8900
+Bakırköy-İncirli;40.9967;28.8755
+Bahçelievler;40.9957;28.8635
+Ataköy-Şirinevler;40.9915;28.8460
+Yenibosna;40.9893;28.8365
+DTM-İstanbul Fuar Merkezi;40.9868;28.8285
+Atatürk Havalimanı;40.9795;28.8210
+Kadıköy;40.9903;29.0235
+Ayrılık Çeşmesi;41.0003;29.0303
+Acıbadem;41.0023;29.0450
+Ünalan;40.9978;29.0605
+Göztepe Metro;40.9937;29.0715
+Yenisahra;40.9850;29.0900
+Kozyatağı;40.9758;29.0990
+Bostancı Metro;40.9655;29.1055
+Küçükyalı Metro;40.9482;29.1225
+Maltepe Metro;40.9357;29.1395
+Huzurevi;40.9310;29.1470
+Gülsuyu;40.9245;29.1545
+Esenkent;40.9208;29.1665
+Hastane-Adliye;40.9165;29.1780
+Soğanlık;40.9130;29.1925
+Kartal Metro;40.9065;29.2105
+Yakacık-Adnan Kahveci;40.8985;29.2250
+Pendik Metro;40.8895;29.2385
+Tavşantepe;40.8820;29.2495
+Fevzi Çakmak;40.8880;29.2690
+Yayalar;40.8975;29.2830
+Kurtköy;40.9085;29.2955
+Sabiha Gökçen Havalimanı;40.9060;29.3105
+Üsküdar;41.0260;29.0160
+Fıstıkağacı;41.0275;29.0285
+Bağlarbaşı;41.0215;29.0360
+Altunizade;41.0217;29.0470
+Kısıklı;41.0235;29.0620
+Bulgurlu;41.0160;29.0750
+Ümraniye;41.0245;29.0860
+Çarşı;41.0260;29.0980
+Yamanevler;41.0240;29.1080
+Çakmak;41.0215;29.1190
+Ihlamurkuyu;41.0185;29.1330
+Altınşehir;41.0155;29.1420
+İmam Hatip Lisesi;41.0140;29.1530
+Dudullu;41.0150;29.1650
+Necip Fazıl;41.0110;29.1790
+Çekmeköy;41.0140;29.1890
+Nispetiye;41.0790;29.0230
+Etiler;41.0825;29.0330
+Boğaziçi Üniversitesi;41.0855;29.0440
+Yıldız;41.0515;29.0135
+Fulya;41.0580;29.0010
+Mecidiyeköy;41.0668;28.9935
+Çağlayan;41.0680;28.9810
+Kağıthane;41.0800;28.9740
+Nurtepe;41.0800;28.9560
+Alibeyköy;41.0790;28.9480
+Çırçır;41.0785;28.9375
+Veysel Karani-Akşemsettin;41.0790;28.9250
+Yeşilpınar;41.0790;28.9150
+Kazım Karabekir;41.0770;28.9050
+Yenimahalle;41.0740;28.8960
+Karadeniz Mahallesi;41.0705;28.8870
+Tekstilkent-Giyimkent;41.0650;28.8760
+Oruç Reis;41.0600;28.8640
+Göztepe Mahallesi;41.0570;28.8480
+Mahmutbey;41.0555;28.8300
+Kemerburgaz;41.1570;28.9100
+Göktürk;41.1810;28.8850
+İhsaniye;41.2270;28.8200
+İstanbul Havalimanı;41.2595;28.7425
+Halkalı;41.0190;28.7660
+Mustafa Kemal;41.0095;28.7745
+Küçükçekmece;40.9895;28.7720
+Florya;40.9760;28.7890
+Florya Akvaryum;40.9690;28.7985
+Yeşilköy;40.9620;28.8260
+Yeşilyurt;40.9630;28.8370
+Ataköy;40.9790;28.8560
+Bakırköy;40.9805;28.8725
+Yenimahalle Marmaray;40.9830;28.8830
+Zeytinburnu Marmaray;40.9880;28.9030
+Kazlıçeşme;40.9920;28.9165
+Sirkeci;41.0150;28.9770
+Söğütlüçeşme;40.9920;29.0370
+Feneryolu;40.9790;29.0480
+Göztepe;40.9785;29.0610
+Erenköy;40.9720;29.0750
+Suadiye;40.9620;29.0865
+Bostancı;40.9545;29.0970
+Küçükyalı;40.9455;29.1100
+İdealtepe;40.9390;29.1185
+Süreyya Plajı;40.9300;29.1260
+Maltepe;40.9225;29.1340
+Cevizli;40.9120;29.1500
+Atalar;40.9040;29.1630
+Başak;40.8985;29.1740
+Kartal;40.8900;29.1880
+Yunus;40.8860;29.2090
+Pendik;40.8800;29.2320
+Kaynarca;40.8745;29.2480
+Tersane;40.8650;29.2640
+Güzelyalı;40.8570;29.2790
+Aydıntepe;40.8500;29.2920
+İçmeler;40.8455;29.3010
+Tuzla;40.8370;29.3150
+Çayırova;40.8310;29.3460
+Fatih;40.8240;29.3640
+Osmangazi;40.8140;29.3790
+Darıca;40.7990;29.3920
+Gebze;40.7850;29.4070
+Beylikdüzü Sondurak;41.0208;28.6240
+Beylikdüzü;41.0115;28.6590
+Avcılar Merkez;40.9870;28.7270
+Küçükçekmece Metrobüs;40.9900;28.7680
+Beşyol;40.9925;28.7930
+Sefaköy;40.9955;28.8080
+Cevizlibağ;41.0165;28.9110
+Topkapı;41.0200;28.9190
+Edirnekapı;41.0310;28.9330
+Ayvansaray;41.0395;28.9420
+Halıcıoğlu;41.0475;28.9490
+Okmeydanı;41.0565;28.9590
+Perpa;41.0630;28.9650
+Zincirlikuyu;41.0668;29.0130
+15 Temmuz Şehitler Köprüsü;41.0375;29.0410
+Acıbadem Metrobüs;41.0110;29.0550
+Uzunçayır;40.9985;29.0570
+Fikirtepe;40.9940;29.0470
+Kabataş;41.0345;28.9915
+Fındıklı;41.0315;28.9890
+Tophane;41.0270;28.9825
+Karaköy;41.0228;28.9755
+Eminönü;41.0170;28.9720
+Gülhane;41.0118;28.9785
+Sultanahmet;41.0060;28.9755
+Çemberlitaş;41.0085;28.9710
+Beyazıt;41.0105;28.9650
+Laleli-Üniversite;41.0100;28.9560
+Yusufpaşa;41.0110;28.9445
+Haseki;41.0125;28.9390
+Fındıkzade;41.0135;28.9345
+Çapa-Şehremini;41.0155;28.9310
+Pazartekke;41.0175;28.9265
+Merkezefendi;41.0125;28.9035
+Beşiktaş;41.0415;29.0065
+Kınalıada;40.9090;29.0530
+Burgazada;40.8810;29.0690
+Heybeliada;40.8775;29.1000
+Büyükada;40.8740;29.1270
+Beykoz;41.1340;29.0950
+Paşabahçe;41.1160;29.0920
+Çubuklu;41.1080;29.0825
+Kanlıca;41.1000;29.0670
+Anadolu Hisarı;41.0820;29.0680
+Çengelköy;41.0500;29.0540
+Beylerbeyi;41.0430;29.0455
+Sarıyer;41.1670;29.0560
+Büyükdere;41.1600;29.0430
+Tarabya;41.1400;29.0540
+Yeniköy;41.1240;29.0680
+İstinye;41.1130;29.0560
+Emirgan;41.1045;29.0540
+Rumeli Hisarı;41.0850;29.0550
+Bebek;41.0770;29.0430
+Arnavutköy;41.0680;29.0425
+Ortaköy;41.0480;29.0255
+Kavacık;41.0920;29.0890

@@ -30,7 +30,7 @@ Canlı İETT/Metro verisi, gerçek ödeme, bütün İstanbul ağı, mobil/web s�
 3. AI merkezli asistan: sunumda internete bağımlı olurdu. Küçük bir parçası 1'e eklendi.
 
 ## Yapı
-- `src/IstanbulUlasim.Core` (netstandard2.0): alan sınıfları, rota motoru, veri erişimi, asistan. Arayüz bilmez.
+- `src/IstanbulUlasim.Core` (net48 ve testler için net8.0): alan sınıfları, rota motoru, veri erişimi, asistan. Arayüz bilmez.
 - `src/IstanbulUlasim.App` (net48, WinForms + DevExpress): yalnızca ekranlar.
 - `tests/IstanbulUlasim.Tests` (net8.0, xUnit).
 

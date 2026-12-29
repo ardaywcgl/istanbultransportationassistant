@@ -1,0 +1,14 @@
+# Durak;Durak;Dakika
+Şişli-Mecidiyeköy;Mecidiyeköy;4
+Gayrettepe;Zincirlikuyu;5
+Uzunçayır;Ünalan;4
+Vezneciler;Beyazıt;6
+Vezneciler;Laleli-Üniversite;6
+Aksaray;Yusufpaşa;5
+Sirkeci;Eminönü;7
+Karaköy;Şişhane;10
+Kadıköy;Söğütlüçeşme;15
+Küçükçekmece;Küçükçekmece Metrobüs;6
+Yıldız;Beşiktaş;16
+Göztepe Metro;Göztepe;22
+Topkapı;Pazartekke;8

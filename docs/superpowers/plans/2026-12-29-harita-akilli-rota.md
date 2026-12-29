@@ -8,7 +8,7 @@
 **Spec:** `docs/superpowers/specs/2026-12-29-harita-akilli-rota-design.md`
 
 ## Global Constraints
-- Core `netstandard2.0`, App `net48`, Tests `net8.0`. Paket sürümleri sabit; DevExpress hep 25.1.7.
+- Core `net48;net8.0` (PBKDF2-SHA256 netstandard2.0'da yok), App `net48`, Tests `net8.0`. Paket sürümleri sabit; DevExpress hep 25.1.7.
 - Kullanıcıya görünen metinler Türkçe; para `46,20 ₺` biçiminde. Anahtar veya şifre koda yazılmaz.
 
 ## Review Focus
